@@ -1,0 +1,10 @@
+
+{
+  "versionName": "1.1",
+  "versionCode": 2,
+  "title": "Cloud Sync Update",
+  "description": "Cloud synchronization, player accounts, synchronized coins and purchased skins.",
+  "apkUrl": "https://github.com/soumyadip-newapp/snake-evolution/releases/download/v1.1.0/Snake_Evolution_v1.1.apk",
+  "sha256": "81F2CCF14386234E140A4ACC144323AE311D36E582CEF4F1CDB910D4BBCA831B",
+  "mandatory": false
+}
